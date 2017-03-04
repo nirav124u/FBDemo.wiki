@@ -10,6 +10,8 @@ HgDocQScan is an application which easily and efficiently manage the family medi
 * Keep Track of medical reports of all family members.
 
 # Application component
+***
+
 
 The application has a two module.
 * App component -
@@ -88,6 +90,8 @@ Go to fragment_about.xml file inside layout folder. THen search for below xml co
                         android:textSize="15sp" />`
 
 Here you can change copy right text value.
+## How to change about text
+Go to fragment_about.xml file and you can see that all about text is hard coded over there. Change it as per your convenience. 
 
 
 
@@ -110,7 +114,6 @@ Here you can change copy right text value.
 
 
 
+***
 
-
-
-
+***

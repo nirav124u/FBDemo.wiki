@@ -8,3 +8,58 @@ HgDocQScan is an application which easily and efficiently manage the family medi
 * Share multiple record with a doctor in a secure way
 * Ability to manage reports
 * Keep Track of medical reports of all family members.
+
+# Application component
+
+The application has a two module.
+* App component -
+This is a main project where all project related code has been written.
+* mupdflibrary-
+This is a pdflibrary which is used to display pdf file within app.
+You can found more about this on http://mupdf.com/.
+
+# Database Table used in application
+`DatabaseOpenHelper` class is a main class which is used to create database.
+There are 4 table used in application.
+## Member Table
+This table contains all members data. Below is the detailed list of all fields.
+* id- Auto generated member id
+* name- Member Name
+* dob- Member date of birth
+* Height- Member's height
+* Weight- Member's Weight
+* blood_grp- Member's blood group.
+* address- Member's address
+* allergies- Member's allergies
+* medical_history- Member's Medical History
+* photo- Path of member's image
+* folderid- This field indicates google drive folder id for that particular member.
+
+##  Image_Table- Report Main Table
+This table is responsible for storing report record. This table has below field.
+* id-unique id
+* name-report name
+* date- report date
+* purpose-report purpose
+* comments- comments in report
+* speciality- report speciality
+* hospital- hospital name 
+* mem_id- It indicates whose report is this.
+* image_address- It contains path for a report image/pdf.
+* img_type- It indicates whether or not report is pdf or image
+* drive_id- It indicates a google drive id of that particular report.
+* resource_id- It indicates goolge_resource id of that particular report.
+* is_uploading- It indicates whether or not report is being uploading or not.
+* medical_id- It indicates medical id of report
+
+
+
+
+
+
+
+
+
+
+
+

@@ -96,8 +96,8 @@ Go to fragment_about.xml file and you can see that all about text is hard coded 
 # How to publish app to google store.
 To publish app in google store, you need to have developer account and apk file. Below are some useful links that explain step by step guide to upload app to play store.
 * [Official Google Step by step process ](https://support.google.com/googleplay/android-developer/answer/113469?hl=en)
-*[Google Developer Console where you will upload app](https://play.google.com/apps/publish/signup/)
-*[Another Step by step guide to publish your app](http://www.androidauthority.com/publishing-first-app-play-store-need-know-383572/)
+* [Google Developer Console where you will upload app](https://play.google.com/apps/publish/signup/)
+* [Another Step by step guide to publish your app](http://www.androidauthority.com/publishing-first-app-play-store-need-know-383572/)
 
 
 

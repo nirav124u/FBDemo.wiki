@@ -99,10 +99,12 @@ To publish app in google store, you need to have developer account and apk file.
 * [Google Developer Console where you will upload app](https://play.google.com/apps/publish/signup/)
 * [Another Step by step guide to publish your app](http://www.androidauthority.com/publishing-first-app-play-store-need-know-383572/)
 
-
-
-
-
+# How to build/Compile app
+Here is a step by step guide to build application.
+* First download and install latest android studio.
+* Import hgdocqscan project into studio.
+* Once project imported, it will automatically download all necessary library and needed build tools from internet and after that you will get message like "Build Successful". 
+* Now you need to connect build apk. You can follow this link on how to build and install app directly into device/emulator. Link : [Build/Run App](https://developer.android.com/training/basics/firstapp/running-app.html)
 
 
 

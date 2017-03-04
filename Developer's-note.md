@@ -71,10 +71,22 @@ This table contains below useful information.
 * hospital- Last entered hospital name
 * medical_id- Last entered medical ID
 
+# Application configuration.
+This section explain how to change terms and condition text, copy right text and about text into application.
+## How to change Terms & Condition text
+Terms and conditions are available to change in strings.xml file under `<string name="eula_string">` field. Ju..st open string.xml file and search for <string name="eula_string"> this string. You can find terms and conditions text there. Change it according to your wish.
+## How to change copyright text
+Go to fragment_about.xml file inside layout folder. THen search for below xml code.
+`<TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="3dp"
+                        android:gravity="center_horizontal"
+                        android:text="Copyright (c) 2016 healthcare-gigs.All rights reserved."
+                        android:textColor="@android:color/black"
+                        android:textSize="15sp" />`
 
-
-
-
+Here you can change copy right text value.
 
 
 

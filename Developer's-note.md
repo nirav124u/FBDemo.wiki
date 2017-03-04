@@ -52,6 +52,44 @@ This table is responsible for storing report record. This table has below field.
 * is_uploading- It indicates whether or not report is being uploading or not.
 * medical_id- It indicates medical id of report
 
+## ReportShare Table
+This table store all information about shared report data. whenever user share any report to the doctor, app stores that particular report data into this table with below data.
+* id- auto generated id
+* rep_id- Report Id which is being shared
+* share_from- This field save data like who is sharing report.
+* share_to- This field save data like with whom report is being share. Generally doctor's email address come here.
+* revoke_time-This field contains time to revoke share access.
+
+## Report_Prefrence Table
+
+This table contains last entered user data into report to make it autopopulate for next time user add any new report.
+This table contains below useful information.
+* col_id- Auto generated column id
+* mem_id- Member id for whom this data is being saved
+* disease- Last enter disease name
+* speciality- last entered speciality name
+* hospital- Last entered hospital name
+* medical_id- Last entered medical ID
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

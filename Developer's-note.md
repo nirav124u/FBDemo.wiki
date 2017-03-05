@@ -114,8 +114,9 @@ So to generate api key navigate to https://console.developers.google.com and log
 
 * Now you will edit this section only if you wish to build your application with other than my given keystore file. If you created your own keystore then you need to generate sha1 from it and paste it in this field. To generate sha1 navigate to java/jdk/bin folder. Open command prompt and paste this line keytool -exportcert -keystore path-to-debug-or-production-keystore -list -v. here you need to pass your own key store path. it will ask for password. You need to enter nirav.123 as a password. It will provide you sha1 and you will paste that sha1 in this credential field.
 
-**Note: You no need to do any of this thing until and unless you want to build this project with other keystore. I have already created keystore and placed it into app folder. So use this only**
+**Note: You no need to do any of this thing until and unless you want to build this project with other keystore. I have already created keystore and placed it into app folder. I have already completed all these steps and app is working fine with this keystore. So no need to change this. THis explanation is just for your reference.**
 
+You can find more about this at https://developers.google.com/drive/android/get-started.
 
 
 

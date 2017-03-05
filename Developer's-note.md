@@ -105,9 +105,16 @@ Here is a step by step guide to build application.
 * Import hgdocqscan project into studio.
 * Once project imported, it will automatically download all necessary library and needed build tools from internet and after that you will get message like "Build Successful". 
 * Now you need to connect build apk. You can follow this link on how to build and install app directly into device/emulator. Link : [Build/Run App](https://developer.android.com/training/basics/firstapp/running-app.html)
+ 
+# How To Update Google Drive Key
 
+For updating google drive key, you need to have keystore file. I have created keystore file and placed it into app folder. You can navigate to HGDocQScan\app folder. Here You will file keystore.jks file. This is a same file which is used to sign production apk and to create a google drive key. Note that you need to use same keystore file for drive key generation and application sign in. If you dont do this then your drive functionality will not work.
 
+So to generate api key navigate to https://console.developers.google.com and login with hgdocqscan@gmail.com account. Now you need to select HGDocQScan Project. Now from left panel select credentials menu. You will see list of credentials here. Now scroll down to bottom of the page and you will see credential name with 'Android Client 1'. Select it and edit it.
 
+* Now you will edit this section only if you wish to build your application with other than my given keystore file. If you created your own keystore then you need to generate sha1 from it and paste it in this field. To generate sha1 navigate to java/jdk/bin folder. Open command prompt and paste this line keytool -exportcert -keystore path-to-debug-or-production-keystore -list -v. here you need to pass your own key store path. it will ask for password. You need to enter nirav.123 as a password. It will provide you sha1 and you will paste that sha1 in this credential field.
+
+**Note: You no need to do any of this thing until and unless you want to build this project with other keystore. I have already created keystore and placed it into app folder. So use this only**
 
 
 
